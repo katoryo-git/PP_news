@@ -1,8 +1,21 @@
 {
-  "lastUpdated": "2026-12-15T11:46:28Z",
+  "lastUpdated": "2026-12-16T07:14:50Z",
   "totalCount": 20,
   "translationNote": "タイトル・要約はDeepLによる機械翻訳です (固有名詞は英語のまま保持)",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "ALM向けのModel-driven Appを初期段階から設計する",
+      "titleOriginal": "Designing Model-Driven Apps for ALM from Day One",
+      "summary": "本番環境への初回リリース前に、Model-driven Appsをデプロイ可能、設定可能、安全、かつアップグレード可能にするための10の実用的なアーキテクチャ原則。ほとんどのModel-driven Appsは、企業のALMプログラムではなく、ある課題から始まります。誰かがテーブル、フォーム、ビュー、アプリケーション、そして場合によってはフローを作成します。そして……",
+      "summaryOriginal": "Ten practical architecture principles for making model-driven apps deployable, configurable, secure, and upgradeable before the first production release. Most model-driven apps begin with a problem, not an enterprise ALM program. Someone creates tables, forms, views, an app, and perhaps a flow. Then...",
+      "product": "Power Apps",
+      "tags": [
+        "Power Apps"
+      ],
+      "url": "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/",
+      "source": "DevBlog"
+    },
     {
       "date": "2026-11-10",
       "title": "Power Platformの新機能：2026年10月/11月の機能更新プログラム",
@@ -248,19 +261,6 @@
         "Copilot Studio"
       ],
       "url": "https://devblogs.microsoft.com/powerplatform/announcing-agent-academy-operative/",
-      "source": "DevBlog"
-    },
-    {
-      "date": "2025-08-20",
-      "title": "「Copilot Studio Agent Academy」の開催を発表：あなたのミッションは今ここから始まります",
-      "titleOriginal": "Announcing Copilot Studio Agent Academy: Your Mission Starts Now",
-      "summary": "Copilot Studio Agent Academyへようこそ。AIエージェントの活用を始めたばかりの方も、Microsoft Copilot Studioのスキルを磨きたい方も、ミッションブリーフィングの準備は万端です。さあ、準備を整えて出発しましょう！今回、新しい自己学習型プログラム「Copilot Studio Agent Academy」をご紹介できることを大変嬉しく思います……",
-      "summaryOriginal": "Welcome to Copilot Studio Agent Academy Whether you’re just starting your journey with AI agents or looking to sharpen your skills in Microsoft Copilot Studio, we’ve got your mission briefing ready and it’s time to suit up! We’re thrilled to introduce Copilot Studio Agent Academy, a new, self-paced ...",
-      "product": "Copilot Studio",
-      "tags": [
-        "Copilot Studio"
-      ],
-      "url": "https://devblogs.microsoft.com/powerplatform/announcing-copilot-studio-agent-academy/",
       "source": "DevBlog"
     }
   ]
