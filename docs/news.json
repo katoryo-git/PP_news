@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-20T18:58:47Z",
+  "lastUpdated": "2026-12-21T22:19:12Z",
   "totalCount": 20,
   "translationNote": "タイトル・要約はDeepLによる機械翻訳です (固有名詞は英語のまま保持)",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "ソリューションにModel-driven Appを追加すると、実際には何が起こるのでしょうか？",
+      "titleOriginal": "What Really Happens When You Add a Model-Driven App to a Solution?",
+      "summary": "Model-driven Appを、Dataverseのコンポーネントと依存関係のグラフとして扱うべき理由、およびそのモデルがパッケージ化やトラブルシューティングをどのように改善するかについて解説します。Model-driven Appを構築し、それを別の環境に移行したいとします。そのWorkflowは単純明快に思えます。アプリをソリューションに追加し、エクスポートして……",
+      "summaryOriginal": "Why a model-driven app should be treated as a graph of Dataverse components and dependencies, and how that model improves packaging and troubleshooting. You built a model-driven app and now want to move it to another environment. The workflow sounds straightforward: add the app to a solution, export...",
+      "product": "Power Apps",
+      "tags": [
+        "Power Apps",
+        "Dataverse"
+      ],
+      "url": "https://devblogs.microsoft.com/powerplatform/what-really-happens-when-you-add-a-model-driven-app-to-a-solution/",
+      "source": "DevBlog"
+    },
     {
       "date": "2026-12-15",
       "title": "ALM向けのModel-driven Appを初期段階から設計する",
@@ -248,19 +262,6 @@
         "Dataverse"
       ],
       "url": "https://devblogs.microsoft.com/powerplatform/dataverse-skills-your-coding-agent-now-speaks-dataverse/",
-      "source": "DevBlog"
-    },
-    {
-      "date": "2026-01-14",
-      "title": "「Agent Academy：オペレーティブ」の発表",
-      "titleOriginal": "Announcing Agent Academy: Operative",
-      "summary": "今年初め、私たちは「Agent Academy: Recruit」をリリースしました。これは、メイカーや開発者がCopilot Studioでエージェントの構築を始めるのに役立つよう設計された基礎学習コースです。その反響は私たちの予想を上回るものでした。リリース以来、数千人の学習者が「Recruit」のカリキュラムを修了し、そして…",
-      "summaryOriginal": "Earlier this year, we launched Agent Academy: Recruit, a foundational learning path designed to help makers and developers get started with building agents in Copilot Studio. The response exceeded our expectations. Since launch, thousands of learners have worked through the Recruit curriculum, and t...",
-      "product": "Copilot Studio",
-      "tags": [
-        "Copilot Studio"
-      ],
-      "url": "https://devblogs.microsoft.com/powerplatform/announcing-agent-academy-operative/",
       "source": "DevBlog"
     }
   ]
